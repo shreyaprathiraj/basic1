@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <form id="userForm" novalidate>
+      <h2>User Registration</h2>
+
+      <div class="form-group">
+        <label for="name">Name *</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your full name"
+          required
+        />
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email *</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="example@domain.com"
+          required
+        />
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number *</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="+91 98765 43210"
+          required
+        />
+        <small class="error" id="phoneError"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password *</label>
+        <div class="password-row">
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Create a strong password"
+            required
+          />
+          <div class="show-password">
+            <input type="checkbox" id="togglePassword" />
+            <label for="togglePassword">Show Password</label>
+          </div>
+        </div>
+        <small class="error" id="passwordError"></small>
+      </div>
+
+      <button type="submit">Submit</button>
+      <div id="confirmation" class="confirmation"></div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
